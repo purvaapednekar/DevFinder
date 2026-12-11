@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevFinder</title>
+  <link rel="stylesheet" href="output.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+
+<body class="font-mono bg-blue-100 text-gray-700">
+  <header>
+    <nav class="flex justify-around items-center font-bold px-2 py-4 tracking-widest"">
+      <div id=" left">
+      <h1 class="text-4xl">DevFinder</h1>
+      </div>
+      <div id="dark-mode" class="flex justify-center items-center gap-2 cursor-pointer">
+        <h1 class="text-xl">DARK</h1>
+        <i class="fa-solid fa-moon text-2xl"></i>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="max-w-10/12 mx-auto mt-2">
+      <div id="search" class=" bg-white flex justify-center items-center px-4 py-4 gap-2 text-xl font-bold rounded-2xl">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Enter username" class="w-full focus:outline-none">
+        <button class="bg-blue-500 py-2 px-4 rounded-2xl text-white cursor-pointer">Search</button>
+      </div>
+    </section>
+
+    <section id="hero" class="bg-white max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
+      <div id="container" class="flex justify-around items-center">
+        <div id="picture" class="rounded-full object-fill border border-gray-400">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgvfwa5bi5Q20QvtZ67EiSSC0Gc0nZVWwPzOLzARYCYQ&s=10" class="rounded-full size-80">
+        </div>
+        <div class="flex justify-center flex-col gap-y-10">
+          <div id="name-info" class="flex justify-between ">
+            <div>
+              <h1>Name</h1>
+              <h3>Username</h3>
+            </div>
+            <div>
+              <p>Joined date</p>
+            </div>
+          </div>
+          <div id="bio">
+            <p>Bio</p>
+          </div>
+          <div id="count" class="flex justify-around items-center bg-blue-100 text-center gap-30 rounded-2xl py-5 px-10">
+            <div>
+              <p>Repos</p>
+              <p>0</p>
+            </div>
+            <div>
+              <p>Followers</p>
+              <p>0</p>
+            </div>
+            <div>
+              <p>Following</p>
+              <p>0</p>
+            </div>
+          </div>
+          <div id="others" class="flex justify-around items-center gap-10">
+            <div class="flex justify-around items-center gap-2">
+              <i class="fa-solid fa-location-dot"></i>
+              <p>Location</p>
+            </div>
+            <div class="flex justify-around items-center gap-2">
+              <i class="fa-solid fa-link"></i>
+              <p>Profile link</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+
+</html>
