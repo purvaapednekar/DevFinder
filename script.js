@@ -21,7 +21,7 @@ const repository = document.getElementById('repositories');
 
 function toggleMode() {
   body.classList.toggle('bg-black');
-  body.classList.toggle('bg-blue-100');
+  body.classList.toggle('#540b0e');
 
   if (body.classList.contains('bg-black')) {
     nav.style.color = 'white';
@@ -31,28 +31,28 @@ function toggleMode() {
 
   const isDark = body.classList.contains('bg-black');
 
-  searchIn.style.backgroundColor = isDark ? 'black' : 'white';
+  searchIn.style.backgroundColor = isDark ? 'black' : '#540b0e';
   searchIn.style.color = isDark ? 'white' : '';
   searchIn.style.border = isDark ? '1px solid white' : '';
 
-  hero.style.backgroundColor = isDark ? 'black' : 'white';
+  hero.style.backgroundColor = isDark ? 'black' : '#540b0e';
   hero.style.color = isDark ? 'white' : '';
   hero.style.border = isDark ? '1px solid white' : '';
 
-  count.style.backgroundColor = isDark ? 'black' : 'white';
+  count.style.backgroundColor = isDark ? 'black' : '';
   count.style.color = isDark ? 'white' : '';
   count.style.border = isDark ? '1px solid white' : '';
 
-  repository.style.backgroundColor = isDark ? 'black' : 'white';
+  repository.style.backgroundColor = isDark ? 'black' : '#540b0e';
   repository.style.color = isDark ? 'white' : '';
   repository.style.border = isDark ? '1px solid white' : '';
 
   let card = document.querySelectorAll('.repo-card');
 
   card.forEach(item => {
-    item.style.backgroundColor = isDark ? 'black' : 'white';
+    item.style.backgroundColor = isDark ? 'black' : '#540b0e';
     item.style.color = isDark ? 'white' : '';
-    item.style.border = isDark ? '1px solid green' : '';
+    item.style.border = isDark ? '1px solid green' : '1px solid #fff3b0';
     item.addEventListener('mouseenter', () => {
       item.style.boxShadow = isDark ? '0 5px 5px rgba(255,255,255,0.2)' : '';
     })
@@ -136,7 +136,7 @@ async function getRepo(output) {
 
   repos.forEach(repo => {
     const card = document.createElement('div');
-    card.className = `repo-card p-5 rounded-xl shadow shadow-black m-5 hover:shadow-lg`
+    card.className = `repo-card border border-[#fff3b0] p-5 rounded-xl shadow shadow-black m-5 hover:shadow-lg`
 
     card.innerHTML = `
       <h2 class='text-3xl'>${repo.name}</h2>

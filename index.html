@@ -9,31 +9,34 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
     integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
     crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="shortcut icon" href="./logo.png" type="image/x-icon">
 </head>
 
-<body class="font-mono bg-blue-100 text-gray-700">
+<body class="font-mono bg-[#fff3b0] text-gray-700">
   <header>
     <nav id="navbar" class="flex justify-around items-center font-bold px-2 py-4 tracking-widest">
-      <div id="left">
-      <h1 class="text-4xl">DevFinder</h1>
+      <div class="flex items-center gap-2" id="left">
+        <img class="size-15" src="./logo.png" alt="">
+        <h1 class="text-4xl">DevFinder</h1>
       </div>
-      <div id="dark-mode" class="flex justify-center items-center gap-2 cursor-pointer border-2  border-green-600 rounded-2xl px-4 py-2">
+      <div id="dark-mode"
+        class="flex justify-center items-center gap-2 cursor-pointer border-2  border-green-600 rounded-2xl px-4 py-2">
         <h1 class="text-xl">DARK</h1>
-        <i  class="fa-solid fa-moon text-2xl"></i>
+        <i class="fa-solid fa-moon text-2xl"></i>
       </div>
     </nav>
   </header>
 
-  <main>
+  <main class="text-white">
     <section class="max-w-10/12 mx-auto mt-2">
-      <div id="search" class=" bg-white flex justify-center items-center px-4 py-4 gap-2 text-xl font-bold rounded-2xl">
+      <div id="search" class=" bg-[#540b0e] flex justify-center items-center px-4 py-4 gap-2 text-xl font-bold rounded-2xl">
         <i class="fa-solid fa-magnifying-glass"></i>
         <input id="user-Input" type="text" placeholder="Enter username" class="w-full focus:outline-none">
         <button id="user-Input-btn" class="bg-blue-500 py-2 px-4 rounded-2xl text-white cursor-pointer">Search</button>
       </div>
     </section>
 
-    <section id="hero" class="bg-white max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
+    <section id="hero" class="bg-[#540b0e] max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
       <div id="container" class="flex justify-around items-center">
         <div id="picture" class="rounded-full border shrink-0 border-gray-400">
           <img id="profile-pic" src='' class="w-48 h-48 object-cover rounded-full">
@@ -51,7 +54,8 @@
           <div>
             <p id="bio">Bio</p>
           </div>
-          <div id="count" class="flex justify-around items-center bg-blue-100 text-center gap-30 rounded-2xl py-5 px-10">
+          <div id="count"
+            class="flex justify-around items-center border border-white text-center gap-30 rounded-2xl py-5 px-10">
             <div>
               <p>Repos</p>
               <p id="repo">0</p>
@@ -79,7 +83,7 @@
       </div>
     </section>
 
-    <section id="repositories" class="bg-white max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
+    <section id="repositories" class="bg-[#540b0e] max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
       <h1 class="text-3xl">Repositories</h1>
       <div id="repo-container" class="grid grid-cols-2 gap-5 gap-y-5">
 
