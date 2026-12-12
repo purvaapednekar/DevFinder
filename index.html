@@ -17,7 +17,7 @@
       <div id="left">
       <h1 class="text-4xl">DevFinder</h1>
       </div>
-      <div id="dark-mode" class="flex justify-center items-center gap-2 cursor-pointer">
+      <div id="dark-mode" class="flex justify-center items-center gap-2 cursor-pointer border-2  border-green-600 rounded-2xl px-4 py-2">
         <h1 class="text-xl">DARK</h1>
         <i  class="fa-solid fa-moon text-2xl"></i>
       </div>
@@ -35,48 +35,56 @@
 
     <section id="hero" class="bg-white max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
       <div id="container" class="flex justify-around items-center">
-        <div id="picture" class="rounded-full object-fill border border-gray-400">
-          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgvfwa5bi5Q20QvtZ67EiSSC0Gc0nZVWwPzOLzARYCYQ&s=10" class="rounded-full size-80">
+        <div id="picture" class="rounded-full border shrink-0 border-gray-400">
+          <img id="profile-pic" src='' class="w-48 h-48 object-cover rounded-full">
         </div>
-        <div class="flex justify-center flex-col gap-y-10">
+        <div class="flex justify-center flex-col gap-y-10 p-10">
           <div id="name-info" class="flex justify-between ">
             <div>
-              <h1>Name</h1>
-              <h3>Username</h3>
+              <h1 id="name" class="text-3xl">Name</h1>
+              <h3 id="userName">Username</h3>
             </div>
             <div>
-              <p>Joined date</p>
+              <p id="join-date">Joined date</p>
             </div>
           </div>
-          <div id="bio">
-            <p>Bio</p>
+          <div>
+            <p id="bio">Bio</p>
           </div>
           <div id="count" class="flex justify-around items-center bg-blue-100 text-center gap-30 rounded-2xl py-5 px-10">
             <div>
               <p>Repos</p>
-              <p>0</p>
+              <p id="repo">0</p>
             </div>
             <div>
               <p>Followers</p>
-              <p>0</p>
+              <p id="followers">0</p>
             </div>
             <div>
               <p>Following</p>
-              <p>0</p>
+              <p id="following">0</p>
             </div>
           </div>
           <div id="others" class="flex justify-around items-center gap-10">
             <div class="flex justify-around items-center gap-2">
               <i class="fa-solid fa-location-dot"></i>
-              <p>Location</p>
+              <p id="location">Location</p>
             </div>
             <div class="flex justify-around items-center gap-2">
               <i class="fa-solid fa-link"></i>
-              <p>Profile link</p>
+              <a id="link" class="hover:underline hover:decoration-blue-500">Profile link</a>
             </div>
           </div>
         </div>
       </div>
+    </section>
+
+    <section id="repositories" class="bg-white max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
+      <h1 class="text-3xl">Repositories</h1>
+      <div id="repo-container" class="grid grid-cols-2 gap-5 gap-y-5">
+
+      </div>
+
     </section>
   </main>
 
