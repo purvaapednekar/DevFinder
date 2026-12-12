@@ -143,6 +143,7 @@ async function getRepo(output) {
       <p>${repo.description || 'No description available'}</p>
       <p class='text-green-500'>Language : ${repo.language || 'Not specified'}</p>
       <p>⭐ ${repo.stargazers_count}</p>
+      <a href = ${repo.html_url} target='_blank' class='text-blue-700 hover:underline'>View Repo</a>
       `
 
     repoContainer.appendChild(card);

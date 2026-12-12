@@ -14,10 +14,10 @@
 
 <body class="font-mono bg-[#fff3b0] text-gray-700">
   <header>
-    <nav id="navbar" class="flex justify-around items-center font-bold px-2 py-4 tracking-widest">
+    <nav id="navbar" class="flex justify-around items-center flex-wrap font-bold gap-4 md:px-8 px-2 py-4 tracking-widest">
       <div class="flex items-center gap-2" id="left">
-        <img class="size-15" src="./logo.png" alt="">
-        <h1 class="text-4xl">DevFinder</h1>
+        <img class="w-10 h-10 md:h-15 md:w-15" src="./logo.png" alt="">
+        <h1 class="text-2xl md:text-4xl">DevFinder</h1>
       </div>
       <div id="dark-mode"
         class="flex justify-center items-center gap-2 cursor-pointer border-2  border-green-600 rounded-2xl px-4 py-2">
@@ -28,23 +28,23 @@
   </header>
 
   <main class="text-white">
-    <section class="max-w-10/12 mx-auto mt-2">
-      <div id="search" class=" bg-[#540b0e] flex justify-center items-center px-4 py-4 gap-2 text-xl font-bold rounded-2xl">
+    <section class="w-10/12 max-w-6xl mx-auto mt-2">
+      <div id="search" class=" bg-[#540b0e] flex justify-center items-center px-4 py-4 gap-2 text-base md:text-xl font-bold rounded-2xl">
         <i class="fa-solid fa-magnifying-glass"></i>
-        <input id="user-Input" type="text" placeholder="Enter username" class="w-full focus:outline-none">
+        <input id="user-Input" type="text" placeholder="Enter username" class="min-w-0 w-full focus:outline-none">
         <button id="user-Input-btn" class="bg-blue-500 py-2 px-4 rounded-2xl text-white cursor-pointer">Search</button>
       </div>
     </section>
 
-    <section id="hero" class="bg-[#540b0e] max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
-      <div id="container" class="flex justify-around items-center">
+    <section id="hero" class="bg-[#540b0e] w-10/12 max-w-6xl mx-auto mt-5 p-5 md:p-10 lg:p-15  rounded-2xl font-bold text-xl">
+      <div id="container" class="flex justify-around items-center flex-col lg:flex-row gap-6 lg:gap-10 text-center lg:text-start">
         <div id="picture" class="rounded-full border shrink-0 border-gray-400">
-          <img id="profile-pic" src='' class="w-48 h-48 object-cover rounded-full">
+          <img id="profile-pic" src='' class="w-32 h-32 lg:w-48 lg:h-48 object-cover rounded-full">
         </div>
-        <div class="flex justify-center flex-col gap-y-10 p-10">
-          <div id="name-info" class="flex justify-between ">
+        <div class="flex justify-center flex-col gap-y-6 md:gap-y-10 p-2 md:p-5 w-full min-w-0">
+          <div id="name-info" class="flex flex-col sm:flex-row justify-between gap-3">
             <div>
-              <h1 id="name" class="text-3xl">Name</h1>
+              <h1 id="name" class="text-2xl md:text-3xl">Name</h1>
               <h3 id="userName">Username</h3>
             </div>
             <div>
@@ -55,7 +55,7 @@
             <p id="bio">Bio</p>
           </div>
           <div id="count"
-            class="flex justify-around items-center border border-white text-center gap-30 rounded-2xl py-5 px-10">
+            class="grid grid-cols-3 w-full min-w-0 border border-white text-center gap-3 md:gap-10 rounded-2xl py-4 px-2 md:px-10 text-sm font-bold md:text-xl">
             <div>
               <p>Repos</p>
               <p id="repo">0</p>
@@ -69,23 +69,23 @@
               <p id="following">0</p>
             </div>
           </div>
-          <div id="others" class="flex justify-around items-center gap-10">
+          <div id="others" class="flex flex-col sm:flex-row justify-center items-center sm:items-start  gap-6 lg:gap-20">
             <div class="flex justify-around items-center gap-2">
               <i class="fa-solid fa-location-dot"></i>
               <p id="location">Location</p>
             </div>
             <div class="flex justify-around items-center gap-2">
-              <i class="fa-solid fa-link"></i>
-              <a id="link" class="hover:underline hover:decoration-blue-500">Profile link</a>
+              <i class="fa-solid fa-link text-sm sm:text-xl"></i>
+              <a id="link" class="hover:underline hover:decoration-blue-500 text-sm sm:text-xl">Profile link</a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="repositories" class="bg-[#540b0e] max-w-10/12 mx-auto mt-5 p-15 rounded-2xl font-bold text-xl">
-      <h1 class="text-3xl">Repositories</h1>
-      <div id="repo-container" class="grid grid-cols-2 gap-5 gap-y-5">
+    <section id="repositories" class="bg-[#540b0e] w-10/12 max-w-6xl mx-auto mt-5 p-5 md:p-10 lg:p-15 rounded-2xl font-bold text-base md:text-xl">
+      <h1 class="text-2xl md:text-3xl">Repositories</h1>
+      <div id="repo-container" class="grid grid-cols-1 lg:grid-cols-2 gap-4 md:gap-5 gap-y-5">
 
       </div>
 
